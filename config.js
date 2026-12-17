@@ -89,7 +89,25 @@ window.IMAGES = {
   amenity5: "/images/amenities/p5.webp",
   amenity6: "/images/amenities/p6.webp",
   amenity7: "/images/amenities/p7.webp",
-  amenity8: "/images/amenities/p8.webp"
+  amenity8: "/images/amenities/p8.webp",
+  location1: "/images/location/l1.webp",
+  location2: "/images/location/l2.webp",
+  location3: "/images/location/l3.webp",
+  location4: "/images/location/l4.webp",
+  location5: "/images/location/l5.webp",
+  location6: "/images/location/l6.webp",
+  location7: "/images/location/l7.webp",
+  location8: "/images/location/l8.webp",
+  location9: "/images/location/l9.webp",
+  locationMob1: "/images/location/lm1.webp",
+  locationMob2: "/images/location/lm2.webp",
+  locationMob3: "/images/location/lm3.webp",
+  locationMob4: "/images/location/lm4.webp",
+  locationMob5: "/images/location/lm5.webp",
+  locationMob6: "/images/location/lm6.webp",
+  locationMob7: "/images/location/lm7.webp",
+  locationMob8: "/images/location/lm8.webp",
+  locationMob9: "/images/location/lm9.webp"
 };
 
 // Gallery & Amenities Text Labels (1 place se sabhi labels update karein)
@@ -342,7 +360,11 @@ window.applyProjectConfig = function () {
           el.loading = "lazy";
           el.decoding = "async";
         }
-        el.src = window.IMAGES[key];
+        if (el.tagName === "SOURCE") {
+          el.srcset = window.IMAGES[key];
+        } else {
+          el.src = window.IMAGES[key];
+        }
       }
     });
 
@@ -455,7 +477,13 @@ if (typeof document !== "undefined") {
     function _bindEarlyNode(el) {
       if (el.hasAttribute("data-config-src")) {
         const k = el.getAttribute("data-config-src");
-        if (k && _earlyImgs[k] && el.getAttribute("src") !== _earlyImgs[k]) el.src = _earlyImgs[k];
+        if (k && _earlyImgs[k]) {
+          if (el.tagName === "SOURCE") {
+            if (el.getAttribute("srcset") !== _earlyImgs[k]) el.srcset = _earlyImgs[k];
+          } else if (el.getAttribute("src") !== _earlyImgs[k]) {
+            el.src = _earlyImgs[k];
+          }
+        }
       }
       if (el.hasAttribute("data-config-alt")) {
         const k = el.getAttribute("data-config-alt");
