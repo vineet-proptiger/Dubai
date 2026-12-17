@@ -1,15 +1,15 @@
 
 // ===============================================================
-// 1. MASTER THEME COLORS (1 place se poore project ke colors change karein)
+// 1. MASTER THEME COLORS
 // ===============================================================
 window.THEME_COLORS = {
-  primary: "#AF751C",      // 🟡 Primary / Accent Color
-  hover: "#8D5D14",        // 🟫 Button Hover Color
-  btnText: "#ffffff",      // ⚪ Button & Badge Text Color (White)
-  mainHeading: "#1E2022",  // ⚫ Main Headings Color
-  subHeading: "#AF751C",   // 🟡 Subheadings & Location Color
-  heading: "#1E2022",      // 🔷 Card Titles, Form Labels & Subtitles
-  text: "#4A4846"          // 📝 Body Content & Paragraph Text Color
+  primary: "#AF751C",      
+  hover: "#8D5D14",        
+  btnText: "#ffffff",      
+  mainHeading: "#1E2022",  
+  subHeading: "#AF751C",   
+  heading: "#1E2022",      
+  text: "#4A4846"          
 };
 
 // ===============================================================
@@ -48,15 +48,15 @@ window.SHEET_WEBHOOK = "https://script.google.com/macros/s/AKfycbw2MGrCI0lVGZZD0
 window.PROPTIGER_URL = "https://www.proptiger.com/data/v1/entity/enquiry";
 
 // ===============================================================
-// 3. Domain & URLs (Change only DOMAIN_NAME - automatically applies everywhere)
+// 3. Domain & URLs 
 // ===============================================================
 window.DOMAIN_NAME = "https://tataorbisghansoliproject.co.in";
 window.SITE_URL = window.DOMAIN_NAME;
 window.BASE_URL = window.DOMAIN_NAME.replace(/\/+$/, "");
 
-// ===============================================================
-// 4. Project Images (1 place se sabhi images manage karein)
-// ===============================================================
+// =========================================
+// 4. Project Images 
+// =========================================
 window.LOGO_IMAGE = "/images/logo/logo.webp";
 
 window.IMAGES = {
@@ -110,7 +110,7 @@ window.IMAGES = {
   locationMob9: "/images/location/lm9.webp"
 };
 
-// Gallery & Amenities Text Labels (1 place se sabhi labels update karein)
+// Gallery & Amenities Text Labels)
 window.GALLERY_LABELS = {
   gallery1: "Iconic High-Rise Towers & Arrival Driveway",
   gallery2: "Central Green Lawn & Glass Clubhouse",
@@ -130,23 +130,23 @@ window.AMENITY_LABELS = {
 };
 
 
-// ===============================================================
+// ==========================================
 // 5. Calling & WhatsApp Details
-// ===============================================================
+// ==========================================
 window.CALL_NO = "919718344024";
 window.CALL_DISPLAY = "+91 9718344024";
 window.WHATSAPP_NO = "919560582493";
 window.WHATSAPP_URL = "https://wa.me/" + window.WHATSAPP_NO + "?text=" + encodeURIComponent("Hi, I am interested in DAMAC Hills Lilac Dubai");
 window._cLink = window.WHATSAPP_URL;
 
-// ===============================================================
+// ===========================================
 // 6. Google Tag Manager (GTM)
-// ===============================================================
+// ===========================================
 window.GTM_ID = "GTM-575H8R87";   
 
-// ===============================================================
+// ============================================
 // 7. Global Buttons (Mobile Sticky Bar)
-// ===============================================================
+// ============================================
 window.GLOBAL_BUTTONS = {
   mobileCall: "Call Now",
   mobileEnquire: "Enquire Now",
