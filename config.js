@@ -22,7 +22,7 @@ window.CITY_ID = "1";
 window.CITY_DISPLAY = "Mumbai";
 window.CITY_SLUG = "mumbai";
 window.PROJECT_LOCATION = "New Launch At Ghansoli, Navi Mumbai.";
-window.PROJECT_PRICE = "₹ 1.99 Cr*";
+window.PROJECT_PRICE = "₹4 Cr*";
 window.PROJECT_CONFIG = "2, 3 BHK & Jodi Residences";
 window.PROJECT_STATUS = "New Launch";
 window.RERA_NO = "PR1331012601575";
@@ -31,7 +31,7 @@ window.RERA_NO = "PR1331012601575";
 window.UNIT_1_TYPE = "2 BHK";
 window.UNIT_1_TITLE = "2 BHK Residence";
 window.UNIT_1_SIZE = "750 Sq.Ft.";
-window.UNIT_1_PRICE = "₹ 1.99 Cr*";
+window.UNIT_1_PRICE = "₹4 Cr*";
 
 window.UNIT_2_TYPE = "3 BHK";
 window.UNIT_2_TITLE = "3 BHK Residence";
@@ -91,6 +91,14 @@ window.IMAGES = {
   amenity6: "/images/amenities/p6.webp",
   amenity7: "/images/amenities/p7.webp",
   amenity8: "/images/amenities/p8.webp",
+  amenity9: "/images/amenities/p9.webp",
+  amenity10: "/images/amenities/p10.webp",
+  amenity11: "/images/amenities/p11.webp",
+  amenity12: "/images/amenities/p12.webp",
+  amenity13: "/images/amenities/p13.webp",
+  amenity14: "/images/amenities/p14.webp",
+  amenity15: "/images/amenities/p15.webp",
+  amenity16: "/images/amenities/p16.webp",
   location1: "/images/location/l1.webp",
   location2: "/images/location/l2.webp",
   location3: "/images/location/l3.webp",
