@@ -61,6 +61,7 @@ window.LOGO_IMAGE = "/images/logo/logo.webp";
 
 window.IMAGES = {
   logo: window.LOGO_IMAGE,
+  brandLockup: "/images/logo/damac-lilac.svg",
   banner1: "/images/hero/banner1.webp",
   banner2: "/images/hero/banner2.webp",
   smDevice1: "/images/hero/smDevice1.webp",

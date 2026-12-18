@@ -219,20 +219,15 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
 .lilac-hero-overlay{position:absolute;inset:0;z-index:10;pointer-events:none;font-family:'Roboto',sans-serif;-webkit-font-smoothing:antialiased}
 .lilac-hero-overlay *{box-sizing:border-box;font-family:'Roboto',sans-serif}
 .lilac-hero-overlay button,.lilac-hero-overlay a{pointer-events:auto}
-.lilac-brand-lockup{display:inline-flex;align-items:center;gap:20px;color:#FFFFFF;user-select:none}
-.lilac-damac-wrap{display:flex;flex-direction:column;align-items:center;line-height:1}
-.lilac-damac-word{font-weight:900;font-style:italic;letter-spacing:0.06em;font-size:28px;text-transform:uppercase}
-.lilac-damac-sub{font-family:'Cormorant Garamond',serif;font-weight:600;letter-spacing:0.32em;font-size:11.5px;margin-top:4px;text-transform:uppercase}
-.lilac-brand-divider{width:1px;height:44px;background:rgba(255,255,255,0.85)}
-.lilac-name-wrap{display:flex;flex-direction:column;align-items:center;line-height:1}
-.lilac-lotus-svg{width:24px;height:17px;margin-bottom:2px;fill:#FFFFFF}
-.lilac-name-word{font-weight:300;letter-spacing:0.14em;font-size:33px;text-transform:uppercase;line-height:0.95}
+.lilac-brand-lockup{display:block;width:clamp(320px,36vw,520px);height:auto;user-select:none}
+.lilac-brand-image{display:block;width:100%;height:auto;object-fit:contain}
 .lilac-headline{margin:0;color:#FFFFFF;font-family:'termina','Roboto',sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:0.02em;line-height:1.2}
 .lilac-subheadline{margin:8px 0 0;color:#FFFFFF;font-family:'termina','Roboto',sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:0.02em;line-height:1.42}
-.lilac-subheadline strong{font-weight:700}
-.lilac-stats-box{border:1.2px solid rgba(255,255,255,0.9);border-radius:14px;background:transparent;color:#FFFFFF;overflow:hidden}
+@keyframes heroPriceBlink{0%,72%{opacity:1}73%,100%{opacity:0}}
+.lilac-subheadline strong{font-weight:700;font-size:1.15em;text-transform:none;color:#FFFFFF;background:linear-gradient(135deg,#F59E0B 0%,#D97706 100%);padding:3px 14px;border-radius:9999px;border:1.5px solid rgba(255,255,255,0.88);box-shadow:0 4px 14px rgba(0,0,0,0.28);display:inline-block;margin-left:6px;vertical-align:baseline;animation:heroPriceBlink 1.3s infinite}
+.lilac-stats-box{border:1.2px solid rgba(255,255,255,0.92);border-radius:14px;background:linear-gradient(90deg,rgba(10,35,68,0.42) 0%,rgba(10,35,68,0.22) 100%);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);color:#FFFFFF;overflow:hidden}
 .lilac-stat-val{font-family:'termina','Roboto',sans-serif;font-weight:700;color:#FFFFFF;line-height:1.2}
-.lilac-stat-lbl{font-family:'termina','Roboto',sans-serif;font-weight:400;color:rgba(255,255,255,0.95);text-transform:uppercase;line-height:1.25;letter-spacing:0.02em}
+.lilac-stat-lbl{font-family:'termina','Roboto',sans-serif;font-weight:500;color:#FFFFFF;text-transform:uppercase;line-height:1.25;letter-spacing:0.02em}
 .lilac-cta-row{display:flex;align-items:center}
 .lilac-btn-brochure{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:#FFFFFF;color:#1F2937;border:none;border-radius:9999px;font-family:'termina','Roboto',sans-serif;font-weight:500;text-transform:uppercase;letter-spacing:0.03em;cursor:pointer;transition:transform 0.2s ease}
 .lilac-btn-brochure:hover{transform:translateY(-1px)}
@@ -246,7 +241,7 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
   .hero-container{height:clamp(540px,54vw,58.5rem);min-height:540px}
   .hero-slider-wrapper,.slide-layer{position:absolute;inset:0;width:100%;height:100%}
   .desktop-hero-image{object-position:center center}
-  .lilac-desktop-brand{position:absolute;top:6.5%;left:59%;transform:none}
+  .lilac-desktop-brand{position:absolute;top:6.5%;right:clamp(24px,3.5vw,56px);left:auto;transform:none}
   .lilac-desktop-content{position:absolute;top:9%;left:clamp(28px,4.5vw,64px);max-width:min(540px,46vw)}
   .lilac-headline{font-size:clamp(22px,2.25vw,33px)}
   .lilac-subheadline{font-size:clamp(14px,1.35vw,20px)}
@@ -277,8 +272,7 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
   .lilac-hero-overlay{display:flex;flex-direction:column;align-items:center;text-align:center;padding:24px 18px 20px}
   .lilac-desktop-brand,.lilac-desktop-stats,.lilac-disclaimer{display:none}
   .lilac-mobile-brand{display:flex;justify-content:center;margin-bottom:20px}
-  .lilac-damac-word{font-size:22px}
-  .lilac-name-word{font-size:26px}
+  .lilac-brand-lockup{width:min(330px,90vw)}
   .lilac-desktop-content{width:100%;max-width:360px;margin:0 auto}
   .lilac-headline{font-size:22px;line-height:1.25}
   .lilac-subheadline{font-size:14.5px;line-height:1.45;margin-top:10px}
@@ -545,56 +539,32 @@ footer{background-color:#05160F!important;background-image:linear-gradient(180de
       <!-- Overlay Content (Desktop & Mobile) -->
       <div class="lilac-hero-overlay">
         <!-- Desktop Brand Lockup (Top Center-Right) -->
-        <div class="lilac-brand-lockup lilac-desktop-brand" aria-label="DAMAC Hills | LILAC">
-          <div class="lilac-damac-wrap">
-            <span class="lilac-damac-word">DAMAC</span>
-            <span class="lilac-damac-sub">HILLS</span>
-          </div>
-          <span class="lilac-brand-divider" aria-hidden="true"></span>
-          <div class="lilac-name-wrap">
-            <svg class="lilac-lotus-svg" viewBox="0 0 24 16" aria-hidden="true">
-              <path d="M12 0C10.5 3.8 10.5 7.4 12 11C13.5 7.4 13.5 3.8 12 0ZM7.2 2.4C6.6 5.6 7.8 8.7 10.7 11.4C9.7 7.9 8.6 5.1 7.2 2.4ZM16.8 2.4C15.4 5.1 14.3 7.9 13.3 11.4C16.2 8.7 17.4 5.6 16.8 2.4ZM3.2 6.6C4.1 9.5 6.3 11.6 9.8 12.6C7.6 10.1 5.4 8.2 3.2 6.6ZM20.8 6.6C18.6 8.2 16.4 10.1 14.2 12.6C17.7 11.6 19.9 9.5 20.8 6.6Z"/>
-            </svg>
-            <span class="lilac-name-word">LILAC</span>
-          </div>
-        </div>
+        <img src="" data-config-src="brandLockup" alt="DAMAC Hills | LILAC" class="lilac-brand-lockup lilac-desktop-brand" />
 
         <!-- Mobile Brand Lockup (Top Center) -->
-        <div class="lilac-brand-lockup lilac-mobile-brand" aria-label="DAMAC Hills | LILAC">
-          <div class="lilac-damac-wrap">
-            <span class="lilac-damac-word">DAMAC</span>
-            <span class="lilac-damac-sub">HILLS</span>
-          </div>
-          <span class="lilac-brand-divider" aria-hidden="true"></span>
-          <div class="lilac-name-wrap">
-            <svg class="lilac-lotus-svg" viewBox="0 0 24 16" aria-hidden="true">
-              <path d="M12 0C10.5 3.8 10.5 7.4 12 11C13.5 7.4 13.5 3.8 12 0ZM7.2 2.4C6.6 5.6 7.8 8.7 10.7 11.4C9.7 7.9 8.6 5.1 7.2 2.4ZM16.8 2.4C15.4 5.1 14.3 7.9 13.3 11.4C16.2 8.7 17.4 5.6 16.8 2.4ZM3.2 6.6C4.1 9.5 6.3 11.6 9.8 12.6C7.6 10.1 5.4 8.2 3.2 6.6ZM20.8 6.6C18.6 8.2 16.4 10.1 14.2 12.6C17.7 11.6 19.9 9.5 20.8 6.6Z"/>
-            </svg>
-            <span class="lilac-name-word">LILAC</span>
-          </div>
-        </div>
+        <img src="" data-config-src="brandLockup" alt="DAMAC Hills | LILAC" class="lilac-brand-lockup lilac-mobile-brand" />
 
         <!-- Main Headline, Subheadline, Stats Box & CTAs -->
         <div class="lilac-desktop-content">
-          <h1 class="lilac-headline">A NEW SHADE OF LUXURY LIVING</h1>
+          <h1 class="lilac-headline">DUBAI — THE RIGHT TIME. THE RIGHT PRICE.</h1>
           <p class="lilac-subheadline">
-            STUDIOS &amp; 1-BR APARTMENTS IN DUBAI<br />
-            FROM <strong>INR 1.9 CRORES*</strong>
+            PREMIUM PROPERTIES IN DUBAI<br />
+            FROM <strong>&#8377;4 Cr*</strong>
           </p>
 
           <!-- Desktop 3-Column Stats Box -->
           <div class="lilac-stats-box lilac-desktop-stats">
             <div class="lilac-stat-cell">
-              <div class="lilac-stat-val">100%</div>
-              <div class="lilac-stat-lbl">DLD FEE WAIVER*</div>
+              <div class="lilac-stat-val">2X</div>
+              <div class="lilac-stat-lbl">GROSS RENTAL YIELD*</div>
             </div>
             <div class="lilac-stat-cell">
-              <div class="lilac-stat-val">INR 48,000</div>
-              <div class="lilac-stat-lbl">PER MONTH*</div>
+              <div class="lilac-stat-val">CURRENCY</div>
+              <div class="lilac-stat-lbl">APPRECIATION POTENTIAL</div>
             </div>
             <div class="lilac-stat-cell">
-              <div class="lilac-stat-val">50/50</div>
-              <div class="lilac-stat-lbl">PAYMENT PLAN*</div>
+              <div class="lilac-stat-val">10-YEAR</div>
+              <div class="lilac-stat-lbl">GOLDEN VISA ELIGIBILITY&dagger;</div>
             </div>
           </div>
 
@@ -602,17 +572,17 @@ footer{background-color:#05160F!important;background-image:linear-gradient(180de
           <div class="lilac-stats-box lilac-mobile-stats">
             <div class="lilac-mobile-stats-top">
               <div class="lilac-stat-cell">
-                <div class="lilac-stat-val">50/50</div>
-                <div class="lilac-stat-lbl">PAYMENT PLAN*</div>
+                <div class="lilac-stat-val">2X</div>
+                <div class="lilac-stat-lbl">GROSS RENTAL YIELD*</div>
               </div>
               <div class="lilac-stat-cell">
-                <div class="lilac-stat-val">INR 48,000</div>
-                <div class="lilac-stat-lbl">PER MONTH*</div>
+                <div class="lilac-stat-val">10-YEAR</div>
+                <div class="lilac-stat-lbl">GOLDEN VISA ELIGIBILITY&dagger;</div>
               </div>
             </div>
             <div class="lilac-mobile-stats-bottom">
-              <span class="lilac-stat-val">100%</span>
-              <span class="lilac-stat-lbl">DLD FEE WAIVER*</span>
+              <span class="lilac-stat-val">CURRENCY</span>
+              <span class="lilac-stat-lbl">APPRECIATION POTENTIAL</span>
             </div>
           </div>
 
@@ -621,12 +591,11 @@ footer{background-color:#05160F!important;background-image:linear-gradient(180de
             <button type="button" onclick="openEnquireModal()" class="lilac-btn-brochure">
               <span class="lilac-btn-brochure-icon" aria-hidden="true">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-                  <polyline points="7 10 12 15 17 10"></polyline>
-                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                  <path d="M5 12h14"></path>
+                  <polyline points="12 5 19 12 12 19"></polyline>
                 </svg>
               </span>
-              <span>DOWNLOAD BROCHURE</span>
+              <span>EXPLORE INVESTMENT OPTIONS</span>
             </button>
 
             <button type="button" onclick="openEnquireModal()" class="lilac-btn-enquire">
@@ -1333,19 +1302,7 @@ footer{background-color:#05160F!important;background-image:linear-gradient(180de
     <footer>
       <div class="lilac-footer-inner">
         <div class="lilac-footer-brand">
-          <div class="lilac-brand-lockup" style="transform:scale(0.85);" aria-label="DAMAC Hills | LILAC">
-            <div class="lilac-damac-wrap">
-              <span class="lilac-damac-word">DAMAC</span>
-              <span class="lilac-damac-sub">HILLS</span>
-            </div>
-            <span class="lilac-brand-divider" aria-hidden="true"></span>
-            <div class="lilac-name-wrap">
-              <svg class="lilac-lotus-svg" viewBox="0 0 24 16" aria-hidden="true">
-                <path d="M12 0C10.5 3.8 10.5 7.4 12 11C13.5 7.4 13.5 3.8 12 0ZM7.2 2.4C6.6 5.6 7.8 8.7 10.7 11.4C9.7 7.9 8.6 5.1 7.2 2.4ZM16.8 2.4C15.4 5.1 14.3 7.9 13.3 11.4C16.2 8.7 17.4 5.6 16.8 2.4ZM3.2 6.6C4.1 9.5 6.3 11.6 9.8 12.6C7.6 10.1 5.4 8.2 3.2 6.6ZM20.8 6.6C18.6 8.2 16.4 10.1 14.2 12.6C17.7 11.6 19.9 9.5 20.8 6.6Z"/>
-              </svg>
-              <span class="lilac-name-word">LILAC</span>
-            </div>
-          </div>
+          <img src="" data-config-src="brandLockup" alt="DAMAC | EMAAR | DANUBE PROPERTIES | AZIZI" class="lilac-brand-lockup" style="width:min(400px,90vw);max-width:100%;" />
         </div>
 
         <p class="lilac-footer-disclaimer">
