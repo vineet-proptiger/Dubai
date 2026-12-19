@@ -83,22 +83,9 @@ window.IMAGES = {
   gallery6: "/images/gallery/g6.webp",
   gallery7: "/images/gallery/g7.webp",
   gallery8: "/images/gallery/g8.webp",
-  amenity1: "/images/amenities/p1.webp",
-  amenity2: "/images/amenities/p2.webp",
-  amenity3: "/images/amenities/p3.webp",
-  amenity4: "/images/amenities/p4.webp",
-  amenity5: "/images/amenities/p5.webp",
-  amenity6: "/images/amenities/p6.webp",
-  amenity7: "/images/amenities/p7.webp",
-  amenity8: "/images/amenities/p8.webp",
-  amenity9: "/images/amenities/p9.webp",
-  amenity10: "/images/amenities/p10.webp",
-  amenity11: "/images/amenities/p11.webp",
-  amenity12: "/images/amenities/p12.webp",
-  amenity13: "/images/amenities/p13.webp",
-  amenity14: "/images/amenities/p14.webp",
-  amenity15: "/images/amenities/p15.webp",
-  amenity16: "/images/amenities/p16.webp",
+  amenity1: "/images/amenities/azizi-venice.webp",
+  amenity2: "/images/amenities/shahrukhz-residence.webp",
+  amenity3: "/images/amenities/the-tropics.webp",
   location1: "/images/location/l1.webp",
   location2: "/images/location/l2.webp",
   location3: "/images/location/l3.webp",
@@ -130,12 +117,9 @@ window.GALLERY_LABELS = {
 };
 
 window.AMENITY_LABELS = {
-  amenity1: "Grand Banquet Hall & Celebration Lounge",
-  amenity2: "Kids' Play Area & Central Lawn",
-  amenity3: "Business Lounge & Co-Working Space",
-  amenity4: "Indoor Multipurpose Sports Court",
-  amenity5: "State-of-the-Art Gymnasium & Fitness Centre",
-  amenity6: "Rooftop Sunset Lounge & Sky Deck"
+  amenity1: "AZIZI VENICE by Azizi Developments",
+  amenity2: "Shahrukhz Residence by Danube Properties",
+  amenity3: "The Tropics by Damac Properties"
 };
 
 
