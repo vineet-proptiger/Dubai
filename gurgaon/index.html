@@ -232,6 +232,8 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
 @keyframes heroPriceBlink{0%,72%{opacity:1}73%,100%{opacity:0}}
 .lilac-subheadline strong{font-weight:700;font-size:1.15em;text-transform:none;color:#FFFFFF;background:linear-gradient(135deg,#F59E0B 0%,#D97706 100%);padding:3px 14px;border-radius:9999px;border:1.5px solid rgba(255,255,255,0.88);box-shadow:0 4px 14px rgba(0,0,0,0.28);display:inline-block;margin-left:6px;vertical-align:baseline;animation:heroPriceBlink 1.3s infinite}
 .lilac-stats-box{border:1.2px solid rgba(255,255,255,0.92);border-radius:14px;background:linear-gradient(90deg,rgba(10,35,68,0.42) 0%,rgba(10,35,68,0.22) 100%);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);color:#FFFFFF;overflow:hidden}
+.lilac-stats-header{padding:8px 14px;text-align:center;background:rgba(5,40,66,0.52);border-bottom:1px solid rgba(255,255,255,0.48);color:#FFE29A;font-family:'termina','Roboto',sans-serif;font-weight:700;font-size:14.5px;letter-spacing:0.08em;text-transform:uppercase;line-height:1.25}
+.lilac-stats-desktop-grid{display:grid;grid-template-columns:repeat(3,1fr)}
 .lilac-stat-val{font-family:'termina','Roboto',sans-serif;font-weight:700;color:#FFFFFF;line-height:1.2}
 .lilac-stat-lbl{font-family:'termina','Roboto',sans-serif;font-weight:500;color:#FFFFFF;text-transform:uppercase;line-height:1.25;letter-spacing:0.02em}
 .lilac-cta-row{display:flex;align-items:center}
@@ -254,7 +256,7 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
   .lilac-headline{font-size:clamp(22px,2.25vw,33px)}
   .lilac-tagline-sub{margin-top:16px;margin-bottom:14px}
   .lilac-subheadline{font-size:clamp(14px,1.35vw,20px);margin-top:10px}
-  .lilac-stats-box{margin-top:26px;display:grid;grid-template-columns:repeat(3,1fr)}
+  .lilac-stats-box{margin-top:26px;display:block}
   .lilac-stat-cell{padding:12px 14px;text-align:center;display:flex;flex-direction:column;justify-content:center;gap:4px}
   .lilac-stat-cell:nth-child(2){border-left:1px solid rgba(255,255,255,0.65);border-right:1px solid rgba(255,255,255,0.65)}
   .lilac-stat-mobile-only{display:none}
@@ -588,37 +590,41 @@ footer{background-color:#05160F!important;background-image:linear-gradient(180de
             FROM <strong>&#8377;1.8 Cr*</strong>
           </p>
 
-          <!-- Desktop 3-Column Stats Box -->
+          <!-- Desktop 3-Column Stats Box (Payment Plan) -->
           <div class="lilac-stats-box lilac-desktop-stats">
-            <div class="lilac-stat-cell">
-              <div class="lilac-stat-val">2X</div>
-              <div class="lilac-stat-lbl">GROSS RENTAL YIELD*</div>
-            </div>
-            <div class="lilac-stat-cell">
-              <div class="lilac-stat-val">CURRENCY</div>
-              <div class="lilac-stat-lbl">APPRECIATION POTENTIAL</div>
-            </div>
-            <div class="lilac-stat-cell">
-              <div class="lilac-stat-val">50/50</div>
-              <div class="lilac-stat-lbl">PAYMENT PLAN*</div>
+            <div class="lilac-stats-header">Flexible Payment Plan &mdash; 10 / 20 / 70</div>
+            <div class="lilac-stats-desktop-grid">
+              <div class="lilac-stat-cell">
+                <div class="lilac-stat-val">10%</div>
+                <div class="lilac-stat-lbl">ON BOOKING</div>
+              </div>
+              <div class="lilac-stat-cell">
+                <div class="lilac-stat-val">20%</div>
+                <div class="lilac-stat-lbl">DURING CONSTRUCTION</div>
+              </div>
+              <div class="lilac-stat-cell">
+                <div class="lilac-stat-val">70%</div>
+                <div class="lilac-stat-lbl">ON HANDOVER</div>
+              </div>
             </div>
           </div>
 
-          <!-- Mobile 2-Row Stats Box -->
+          <!-- Mobile 2-Row Stats Box (Payment Plan) -->
           <div class="lilac-stats-box lilac-mobile-stats">
+            <div class="lilac-stats-header">Flexible Payment Plan &mdash; 10 / 20 / 70</div>
             <div class="lilac-mobile-stats-top">
               <div class="lilac-stat-cell">
-                <div class="lilac-stat-val">2X</div>
-                <div class="lilac-stat-lbl">GROSS RENTAL YIELD*</div>
+                <div class="lilac-stat-val">10%</div>
+                <div class="lilac-stat-lbl">ON BOOKING</div>
               </div>
               <div class="lilac-stat-cell">
-                <div class="lilac-stat-val">50/50</div>
-                <div class="lilac-stat-lbl">PAYMENT PLAN*</div>
+                <div class="lilac-stat-val">70%</div>
+                <div class="lilac-stat-lbl">ON HANDOVER</div>
               </div>
             </div>
             <div class="lilac-mobile-stats-bottom">
-              <span class="lilac-stat-val">CURRENCY</span>
-              <span class="lilac-stat-lbl">APPRECIATION POTENTIAL</span>
+              <span class="lilac-stat-val">20%</span>
+              <span class="lilac-stat-lbl">DURING CONSTRUCTION</span>
             </div>
           </div>
 
