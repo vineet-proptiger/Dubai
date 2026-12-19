@@ -16,14 +16,14 @@ window.THEME_COLORS = {
 // 2. Backend API & Google Sheet Settings & Project Variables
 // ===============================================================
 window.PROJECT_ID = "3519743";
-window.PROJECT_NAME = "Tata Orbis";
-window.DEVELOPER_NAME = "Tata Housing";
+window.PROJECT_NAME = "Dubai";
+window.DEVELOPER_NAME = "DAMAC,Danube And Azizi Developments";
 window.CITY_ID = "1";
-window.CITY_DISPLAY = "Mumbai";
-window.CITY_SLUG = "mumbai";
-window.PROJECT_LOCATION = "New Launch At Ghansoli, Navi Mumbai.";
-window.PROJECT_PRICE = "₹4 Cr*";
-window.PROJECT_CONFIG = "2, 3 BHK & Jodi Residences";
+window.CITY_DISPLAY = "Gurgaon";
+window.CITY_SLUG = "gurgaon";
+window.PROJECT_LOCATION = "Gurgaon";
+window.PROJECT_PRICE = "₹1.8 Cr*";
+window.PROJECT_CONFIG = "";
 window.PROJECT_STATUS = "New Launch";
 window.RERA_NO = "PR1331012601575";
 
@@ -31,7 +31,7 @@ window.RERA_NO = "PR1331012601575";
 window.UNIT_1_TYPE = "2 BHK";
 window.UNIT_1_TITLE = "2 BHK Residence";
 window.UNIT_1_SIZE = "750 Sq.Ft.";
-window.UNIT_1_PRICE = "₹4 Cr*";
+window.UNIT_1_PRICE = "₹1.8 Cr*";
 
 window.UNIT_2_TYPE = "3 BHK";
 window.UNIT_2_TITLE = "3 BHK Residence";
@@ -39,9 +39,9 @@ window.UNIT_2_SIZE = "970-1155 Sq.Ft.";
 window.UNIT_2_PRICE = "Ask For Price";
 
 window.MAP_EMBED_URL = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7539.434027655441!2d72.99967779213172!3d19.12006657837504!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c1004093bc93%3A0x1cb5681c3f264d68!2sTata%20Orbis%20Ghansoli!5e0!3m2!1sen!2sin!4v1796791298304!5m2!1sen!2sin";
-window.MAP_LABEL = "Ghansoli, Navi Mumbai";
+window.MAP_LABEL = "Guragaon";
 
-window.SHEET_NAME = "Mumbai";
+window.SHEET_NAME = "Gurgaon";
 window.SECRET_KEY = "6c7f9ad8b2a1e0f4d5a8c0b9f6e2a4d190";
 
 window.SHEET_WEBHOOK = "https://script.google.com/macros/s/AKfycbw2MGrCI0lVGZZD049RrqM52ubNIHHZLzuk7mIg9KMVacJREV9sw05jnPMvT5OeNtWt/exec";
