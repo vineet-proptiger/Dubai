@@ -50,7 +50,7 @@ window.PROPTIGER_URL = "https://www.proptiger.com/data/v1/entity/enquiry";
 // ===============================================================
 // 3. Domain & URLs 
 // ===============================================================
-window.DOMAIN_NAME = "https://tataorbisghansoliproject.co.in";
+window.DOMAIN_NAME = "https://dubai-off-plan-launches.com";
 window.SITE_URL = window.DOMAIN_NAME;
 window.BASE_URL = window.DOMAIN_NAME.replace(/\/+$/, "");
 
