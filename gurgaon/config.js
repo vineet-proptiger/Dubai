@@ -89,21 +89,9 @@ window.IMAGES = {
   location1: "images/location/l1.webp",
   location2: "images/location/l2.webp",
   location3: "images/location/l3.webp",
-  location4: "images/location/l4.webp",
-  location5: "images/location/l5.webp",
-  location6: "images/location/l6.webp",
-  location7: "images/location/l7.webp",
-  location8: "images/location/l8.webp",
-  location9: "images/location/l9.webp",
   locationMob1: "images/location/lm1.webp",
   locationMob2: "images/location/lm2.webp",
-  locationMob3: "images/location/lm3.webp",
-  locationMob4: "images/location/lm4.webp",
-  locationMob5: "images/location/lm5.webp",
-  locationMob6: "images/location/lm6.webp",
-  locationMob7: "images/location/lm7.webp",
-  locationMob8: "images/location/lm8.webp",
-  locationMob9: "images/location/lm9.webp"
+  locationMob3: "images/location/lm3.webp"
 };
 
 // Gallery & Amenities Text Labels)
