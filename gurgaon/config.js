@@ -117,7 +117,7 @@ window.AMENITY_LABELS = {
 window.CALL_NO = "919718344024";
 window.CALL_DISPLAY = "+91 9718344024";
 window.WHATSAPP_NO = "919560582493";
-window.WHATSAPP_URL = "https://wa.me/" + window.WHATSAPP_NO + "?text=" + encodeURIComponent("Hi, I am interested in Dubai Off-Plan Properties (Azizi Venice, Shahrukhz Residence, The Tropics). Please share details.");
+window.WHATSAPP_URL = "https://wa.me/" + window.WHATSAPP_NO + "?text=" + encodeURIComponent("Hi, I am interested in Dubai Off-Plan Properties .Please share details.");
 window._cLink = window.WHATSAPP_URL;
 
 // ===========================================
