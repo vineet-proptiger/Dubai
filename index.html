@@ -232,7 +232,7 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
 .lilac-subheadline strong{font-weight:700;font-size:calc(1.15em + 1px);text-transform:none;color:#FFFFFF;background:#B45309;padding:3px 14px;border-radius:9999px;border:1.5px solid rgba(255,255,255,0.88);box-shadow:0 4px 14px rgba(0,0,0,0.28);display:inline-block;margin-left:6px;vertical-align:baseline;animation:heroPriceBlink 1.3s infinite}
 .lilac-stats-box{border:1.2px solid rgba(255,255,255,0.92);border-radius:14px;background:linear-gradient(90deg,rgba(10,35,68,0.42) 0%,rgba(10,35,68,0.22) 100%);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);color:#FFFFFF;overflow:hidden}
 .lilac-stats-header{padding:8px 14px;text-align:center;background:rgba(5,40,66,0.52);border-bottom:1px solid rgba(255,255,255,0.48);color:#FFE29A;font-family:'termina','Roboto',sans-serif;font-weight:700;font-size:14.5px;letter-spacing:0.08em;text-transform:uppercase;line-height:1.25}
-.lilac-stats-desktop-grid{display:grid;grid-template-columns:repeat(3,1fr)}
+.lilac-stats-desktop-grid{display:grid;grid-template-columns:repeat(2,1fr)}
 .lilac-stat-val{font-family:'termina','Roboto',sans-serif;font-weight:700;color:#FFFFFF;line-height:1.2}
 .lilac-stat-lbl{font-family:'termina','Roboto',sans-serif;font-weight:500;color:#FFFFFF;text-transform:uppercase;line-height:1.25;letter-spacing:0.02em}
 .lilac-cta-row{display:flex;align-items:center}
@@ -257,7 +257,8 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
   .lilac-subheadline{font-size:clamp(14px,1.35vw,20px);margin-top:10px}
   .lilac-stats-box{margin-top:26px;display:block}
   .lilac-stat-cell{padding:12px 14px;text-align:center;display:flex;flex-direction:column;justify-content:center;gap:4px}
-  .lilac-stat-cell:nth-child(2){border-left:1px solid rgba(255,255,255,0.65);border-right:1px solid rgba(255,255,255,0.65)}
+  .lilac-stat-cell:nth-child(odd){border-right:1px solid rgba(255,255,255,0.65)}
+  .lilac-stat-cell:nth-child(1),.lilac-stat-cell:nth-child(2){border-bottom:1px solid rgba(255,255,255,0.65)}
   .lilac-stat-mobile-only{display:none}
   .lilac-stat-val{font-size:clamp(15px,1.4vw,21px)}
   .lilac-stat-lbl{font-size:14.5px}
@@ -294,11 +295,11 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
   .lilac-subheadline{font-size:14.5px;line-height:1.45;margin-top:10px}
   .lilac-mobile-stats{margin-top:18px;width:100%;max-width:340px;margin-left:auto;margin-right:auto}
   .lilac-mobile-stats-top{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid rgba(255,255,255,0.7)}
+  .lilac-mobile-stats-top:last-child{border-bottom:none}
   .lilac-mobile-stats-top .lilac-stat-cell{padding:12px 10px;display:flex;flex-direction:column;justify-content:center;gap:4px}
   .lilac-mobile-stats-top .lilac-stat-cell:first-child{border-right:1px solid rgba(255,255,255,0.7)}
-  .lilac-mobile-stats-bottom{padding:11px 12px;display:flex;align-items:baseline;justify-content:center;gap:6px}
   .lilac-stat-val{font-size:17px}
-  .lilac-stat-lbl{font-size:14.5px}
+  .lilac-stat-lbl{font-size:12.5px}
   .lilac-cta-row{margin-top:20px;flex-direction:column;gap:12px;width:100%;max-width:265px;margin-left:auto;margin-right:auto}
   .lilac-btn-brochure{width:100%;padding:8px 18px;font-size:14.5px;justify-content:center}
   .lilac-btn-enquire{width:100%;padding:12px 20px;font-size:14.5px}
@@ -588,49 +589,58 @@ footer{background-color:#05160F!important;background-image:linear-gradient(180de
 
         <!-- Main Headline, Subheadline, Stats Box & CTAs -->
         <div class="lilac-desktop-content">
-          <p class="lilac-eyebrow">Your Wealth Deserves a Global Address.</p>
-          <h1 class="lilac-headline">DUBAI &ndash; THE RIGHT TIME. THE RIGHT INVESTMENT.</h1>
-          <p class="lilac-tagline-sub"><span>Global Investment</span><span class="lilac-tagline-sep" aria-hidden="true">|</span><span>Golden Visa Opportunity</span></p>
+          <p class="lilac-eyebrow">Dubai Property Investment</p>
+          <h1 class="lilac-headline">A GOLDEN OPPORTUNITY TO OWN</h1>
           <p class="lilac-subheadline">
-            PREMIUM PROPERTIES IN DUBAI<br />
-            FROM <strong>&#8377;1.8 Cr*</strong>
+            APARTMENTS IN DUBAI<br />
+            FROM <strong>INR 1.76 Cr*</strong>
           </p>
 
-          <!-- Desktop 3-Column Stats Box (Payment Plan) -->
+          <!-- Desktop 2x2 Stats Box (Payment Plan) -->
           <div class="lilac-stats-box lilac-desktop-stats">
-            <div class="lilac-stats-header">Flexible Payment Plan &mdash; 10 / 20 / 70</div>
+            <div class="lilac-stats-header">Flexible Payment Plan &mdash; 10 / 10 / 30 / 50</div>
             <div class="lilac-stats-desktop-grid">
               <div class="lilac-stat-cell">
                 <div class="lilac-stat-val">10%</div>
-                <div class="lilac-stat-lbl">ON BOOKING</div>
+                <div class="lilac-stat-lbl">AT THE TIME OF BOOKING</div>
               </div>
               <div class="lilac-stat-cell">
-                <div class="lilac-stat-val">20%</div>
+                <div class="lilac-stat-val">10%</div>
+                <div class="lilac-stat-lbl">WITHIN 30 DAYS OF BOOKING</div>
+              </div>
+              <div class="lilac-stat-cell">
+                <div class="lilac-stat-val">30%</div>
                 <div class="lilac-stat-lbl">DURING CONSTRUCTION</div>
               </div>
               <div class="lilac-stat-cell">
-                <div class="lilac-stat-val">70%</div>
-                <div class="lilac-stat-lbl">ON HANDOVER</div>
+                <div class="lilac-stat-val">50%</div>
+                <div class="lilac-stat-lbl">ON COMPLETION / HANDOVER</div>
               </div>
             </div>
           </div>
 
-          <!-- Mobile 2-Row Stats Box (Payment Plan) -->
+          <!-- Mobile 2x2 Stats Box (Payment Plan) -->
           <div class="lilac-stats-box lilac-mobile-stats">
-            <div class="lilac-stats-header">Flexible Payment Plan &mdash; 10 / 20 / 70</div>
+            <div class="lilac-stats-header">Flexible Payment Plan &mdash; 10 / 10 / 30 / 50</div>
             <div class="lilac-mobile-stats-top">
               <div class="lilac-stat-cell">
                 <div class="lilac-stat-val">10%</div>
-                <div class="lilac-stat-lbl">ON BOOKING</div>
+                <div class="lilac-stat-lbl">AT THE TIME OF BOOKING</div>
               </div>
               <div class="lilac-stat-cell">
-                <div class="lilac-stat-val">70%</div>
-                <div class="lilac-stat-lbl">ON HANDOVER</div>
+                <div class="lilac-stat-val">10%</div>
+                <div class="lilac-stat-lbl">WITHIN 30 DAYS OF BOOKING</div>
               </div>
             </div>
-            <div class="lilac-mobile-stats-bottom">
-              <span class="lilac-stat-val">20%</span>
-              <span class="lilac-stat-lbl">DURING CONSTRUCTION</span>
+            <div class="lilac-mobile-stats-top">
+              <div class="lilac-stat-cell">
+                <div class="lilac-stat-val">30%</div>
+                <div class="lilac-stat-lbl">DURING CONSTRUCTION</div>
+              </div>
+              <div class="lilac-stat-cell">
+                <div class="lilac-stat-val">50%</div>
+                <div class="lilac-stat-lbl">ON COMPLETION / HANDOVER</div>
+              </div>
             </div>
           </div>
 
@@ -721,7 +731,7 @@ footer{background-color:#05160F!important;background-image:linear-gradient(180de
 
         <div class="legacy-grid">
           <div class="legacy-card legacy-card--1">
-            <h3 class="legacy-card-title" style="text-transform:none;">&#8377;4 Cr*</h3>
+            <h3 class="legacy-card-title" style="text-transform:none;">INR 1.76 Cr*</h3>
             <p class="legacy-card-sub">Starting price</p>
           </div>
           <div class="legacy-card legacy-card--2">
@@ -729,7 +739,7 @@ footer{background-color:#05160F!important;background-image:linear-gradient(180de
             <p class="legacy-card-sub">Rental return potential</p>
           </div>
           <div class="legacy-card legacy-card--3">
-            <h3 class="legacy-card-title">FLEXIBLE</h3>
+            <h3 class="legacy-card-title">50/50</h3>
             <p class="legacy-card-sub">Payment plan</p>
           </div>
           <div class="legacy-card legacy-card--4">
@@ -870,7 +880,7 @@ footer{background-color:#05160F!important;background-image:linear-gradient(180de
               </p>
               <p class="iconic-prop-loc" style="margin-bottom:0;">
                 <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="flex-shrink:0;color:#111827;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
-                <span>Near Dubai Silicon Oasis & Academic City</span>
+                <span>Dubai Silicon Oasis & Academic City</span>
               </p>
             </div>
             <div class="iconic-prop-footer">
@@ -1127,20 +1137,20 @@ footer{background-color:#05160F!important;background-image:linear-gradient(180de
         <div class="world-luxury-slider">
           <div class="world-luxury-track" id="worldLuxuryTrack">
             <div class="world-luxury-slide">
-              <picture class="w-full h-full block"><source media="(max-width: 767px)" srcset="images/location/lm1.webp" data-config-src="locationMob1" /><img src="images/location/l1.webp" data-config-src="location1" alt="DAMAC Islands" class="world-luxury-img" loading="eager" /></picture>
+              <picture class="w-full h-full block"><source media="(max-width: 767px)" srcset="images/location/lm1.webp" data-config-src="locationMob1" /><img src="images/location/l1.webp" data-config-src="location1" alt="Palm Jumeirah" class="world-luxury-img" loading="eager" /></picture>
               <div class="world-luxury-scrim"></div>
               <div class="world-luxury-overlay">
                 <div>
                   <div class="world-luxury-title-row">
-                    <h3 class="world-luxury-title">DAMAC Islands</h3>
+                    <h3 class="world-luxury-title">Palm Jumeirah</h3>
                     <span class="world-luxury-loc">
                       <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
-                      Dubailand
+                      Dubai Waterfront
                     </span>
                   </div>
                   <ul class="world-luxury-bullets">
-                    <li>Dubai’s first-ever island community</li>
-                    <li>Inspired by the world’s most exotic tropical destinations</li>
+                    <li>Iconic man-made island with panoramic Arabian Gulf views</li>
+                    <li>Ultra-luxury beachfront villas, resorts &amp; signature residences</li>
                   </ul>
                 </div>
                 <button type="button" onclick="openEnquireModal()" class="world-luxury-know-btn">
@@ -1150,30 +1160,7 @@ footer{background-color:#05160F!important;background-image:linear-gradient(180de
               </div>
             </div>
             <div class="world-luxury-slide">
-              <picture class="w-full h-full block"><source media="(max-width: 767px)" srcset="images/location/lm2.webp" data-config-src="locationMob2" /><img src="images/location/l2.webp" data-config-src="location2" alt="DAMAC Lagoons" class="world-luxury-img" loading="lazy" /></picture>
-              <div class="world-luxury-scrim"></div>
-              <div class="world-luxury-overlay">
-                <div>
-                  <div class="world-luxury-title-row">
-                    <h3 class="world-luxury-title">DAMAC Lagoons</h3>
-                    <span class="world-luxury-loc">
-                      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
-                      Dubailand
-                    </span>
-                  </div>
-                  <ul class="world-luxury-bullets">
-                    <li>Mediterranean living redefined</li>
-                    <li>A sprawling 45 million sq. ft. haven</li>
-                  </ul>
-                </div>
-                <button type="button" onclick="openEnquireModal()" class="world-luxury-know-btn">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 11V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2"></path><path d="M14 10V4a2 2 0 0 0-2-2 2 2 0 0 0-2 2v2"></path><path d="M10 10.5V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2v8"></path><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"></path></svg>
-                  <span>KNOW MORE</span>
-                </button>
-              </div>
-            </div>
-            <div class="world-luxury-slide">
-              <picture class="w-full h-full block"><source media="(max-width: 767px)" srcset="images/location/lm3.webp" data-config-src="locationMob3" /><img src="images/location/l3.webp" data-config-src="location3" alt="DAMAC Hills" class="world-luxury-img" loading="lazy" /></picture>
+              <picture class="w-full h-full block"><source media="(max-width: 767px)" srcset="images/location/lm2.webp" data-config-src="locationMob2" /><img src="images/location/l2.webp" data-config-src="location2" alt="DAMAC Hills" class="world-luxury-img" loading="lazy" /></picture>
               <div class="world-luxury-scrim"></div>
               <div class="world-luxury-overlay">
                 <div>
@@ -1181,12 +1168,12 @@ footer{background-color:#05160F!important;background-image:linear-gradient(180de
                     <h3 class="world-luxury-title">DAMAC Hills</h3>
                     <span class="world-luxury-loc">
                       <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
-                      Dubailand
+                      Al Hebiah Third
                     </span>
                   </div>
                   <ul class="world-luxury-bullets">
-                    <li>A self-sustained golf community</li>
-                    <li>Spanning 42 million sq. ft. of excellence</li>
+                    <li>Home to Lilac by Damac in a lush golf community</li>
+                    <li>Family-friendly living spanning 42 million sq. ft.</li>
                   </ul>
                 </div>
                 <button type="button" onclick="openEnquireModal()" class="world-luxury-know-btn">
@@ -1196,20 +1183,20 @@ footer{background-color:#05160F!important;background-image:linear-gradient(180de
               </div>
             </div>
             <div class="world-luxury-slide">
-              <picture class="w-full h-full block"><source media="(max-width: 767px)" srcset="images/location/lm4.webp" data-config-src="locationMob4" /><img src="images/location/l4.webp" data-config-src="location4" alt="DAMAC Riverside" class="world-luxury-img" loading="lazy" /></picture>
+              <picture class="w-full h-full block"><source media="(max-width: 767px)" srcset="images/location/lm3.webp" data-config-src="locationMob3" /><img src="images/location/l3.webp" data-config-src="location3" alt="Dubai Creek Harbour" class="world-luxury-img" loading="lazy" /></picture>
               <div class="world-luxury-scrim"></div>
               <div class="world-luxury-overlay">
                 <div>
                   <div class="world-luxury-title-row">
-                    <h3 class="world-luxury-title">DAMAC Riverside</h3>
+                    <h3 class="world-luxury-title">Dubai Creek Harbour</h3>
                     <span class="world-luxury-loc">
                       <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
-                      Dubai Investment Park 2
+                      Creek Waterfront
                     </span>
                   </div>
                   <ul class="world-luxury-bullets">
-                    <li>Dubai’s premier riverside community</li>
-                    <li>Unparalleled waterfront excellence</li>
+                    <li>Home to Valia by Emaar along scenic creekside promenades</li>
+                    <li>Prime skyline views with strong capital appreciation</li>
                   </ul>
                 </div>
                 <button type="button" onclick="openEnquireModal()" class="world-luxury-know-btn">
@@ -1219,20 +1206,20 @@ footer{background-color:#05160F!important;background-image:linear-gradient(180de
               </div>
             </div>
             <div class="world-luxury-slide">
-              <picture class="w-full h-full block"><source media="(max-width: 767px)" srcset="images/location/lm5.webp" data-config-src="locationMob5" /><img src="images/location/l5.webp" data-config-src="location5" alt="Couture by Cavalli" class="world-luxury-img" loading="lazy" /></picture>
+              <picture class="w-full h-full block"><source media="(max-width: 767px)" srcset="images/location/lm4.webp" data-config-src="locationMob4" /><img src="images/location/l4.webp" data-config-src="location4" alt="Sheikh Zayed Road" class="world-luxury-img" loading="lazy" /></picture>
               <div class="world-luxury-scrim"></div>
               <div class="world-luxury-overlay">
                 <div>
                   <div class="world-luxury-title-row">
-                    <h3 class="world-luxury-title">Couture by Cavalli</h3>
+                    <h3 class="world-luxury-title">Sheikh Zayed Road</h3>
                     <span class="world-luxury-loc">
                       <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
-                      Dubai Waterfront
+                      Jebel Ali First
                     </span>
                   </div>
                   <ul class="world-luxury-bullets">
-                    <li>Masterfully designed by Roberto Cavalli</li>
-                    <li>A bespoke collection of luxury apartments and penthouses</li>
+                    <li>Home to Sobha Central on Dubai’s flagship highway</li>
+                    <li>Direct connectivity to Marina, Downtown &amp; business hubs</li>
                   </ul>
                 </div>
                 <button type="button" onclick="openEnquireModal()" class="world-luxury-know-btn">
@@ -1242,20 +1229,20 @@ footer{background-color:#05160F!important;background-image:linear-gradient(180de
               </div>
             </div>
             <div class="world-luxury-slide">
-              <picture class="w-full h-full block"><source media="(max-width: 767px)" srcset="images/location/lm6.webp" data-config-src="locationMob6" /><img src="images/location/l6.webp" data-config-src="location6" alt="DAMAC Bay by Cavalli" class="world-luxury-img" loading="lazy" /></picture>
+              <picture class="w-full h-full block"><source media="(max-width: 767px)" srcset="images/location/lm5.webp" data-config-src="locationMob5" /><img src="images/location/l5.webp" data-config-src="location5" alt="Palm Jebel Ali" class="world-luxury-img" loading="lazy" /></picture>
               <div class="world-luxury-scrim"></div>
               <div class="world-luxury-overlay">
                 <div>
                   <div class="world-luxury-title-row">
-                    <h3 class="world-luxury-title">DAMAC Bay by Cavalli</h3>
+                    <h3 class="world-luxury-title">Palm Jebel Ali</h3>
                     <span class="world-luxury-loc">
                       <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
-                      Dubai Harbour
+                      Fronds M &amp; N
                     </span>
                   </div>
                   <ul class="world-luxury-bullets">
-                    <li>Iconic designer residences by Cavalli</li>
-                    <li>Endless sea views and unmatched elegance</li>
+                    <li>Home to Palm Central by Nakheel on pristine coastlines</li>
+                    <li>Next-generation island living with private beach access</li>
                   </ul>
                 </div>
                 <button type="button" onclick="openEnquireModal()" class="world-luxury-know-btn">
@@ -1265,20 +1252,20 @@ footer{background-color:#05160F!important;background-image:linear-gradient(180de
               </div>
             </div>
             <div class="world-luxury-slide">
-              <picture class="w-full h-full block"><source media="(max-width: 767px)" srcset="images/location/lm7.webp" data-config-src="locationMob7" /><img src="images/location/l7.webp" data-config-src="location7" alt="DAMAC Casa" class="world-luxury-img" loading="lazy" /></picture>
+              <picture class="w-full h-full block"><source media="(max-width: 767px)" srcset="images/location/lm6.webp" data-config-src="locationMob6" /><img src="images/location/l6.webp" data-config-src="location6" alt="Dubai Silicon Oasis" class="world-luxury-img" loading="lazy" /></picture>
               <div class="world-luxury-scrim"></div>
               <div class="world-luxury-overlay">
                 <div>
                   <div class="world-luxury-title-row">
-                    <h3 class="world-luxury-title">DAMAC Casa</h3>
+                    <h3 class="world-luxury-title">Dubai Silicon Oasis</h3>
                     <span class="world-luxury-loc">
                       <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
-                      Al Sufouh
+                      Academic City
                     </span>
                   </div>
                   <ul class="world-luxury-bullets">
-                    <li>Ultra-luxury living on the beachfront</li>
-                    <li>Residences with Palm Jumeirah views</li>
+                    <li>Near The Grounds by Aldar in a thriving innovation corridor</li>
+                    <li>High rental demand from tech &amp; university communities</li>
                   </ul>
                 </div>
                 <button type="button" onclick="openEnquireModal()" class="world-luxury-know-btn">
@@ -1288,20 +1275,20 @@ footer{background-color:#05160F!important;background-image:linear-gradient(180de
               </div>
             </div>
             <div class="world-luxury-slide">
-              <picture class="w-full h-full block"><source media="(max-width: 767px)" srcset="images/location/lm8.webp" data-config-src="locationMob8" /><img src="images/location/l8.webp" data-config-src="location8" alt="Safa Two de GRISOGONO" class="world-luxury-img" loading="lazy" /></picture>
+              <picture class="w-full h-full block"><source media="(max-width: 767px)" srcset="images/location/lm7.webp" data-config-src="locationMob7" /><img src="images/location/l7.webp" data-config-src="location7" alt="Expo City Dubai" class="world-luxury-img" loading="lazy" /></picture>
               <div class="world-luxury-scrim"></div>
               <div class="world-luxury-overlay">
                 <div>
                   <div class="world-luxury-title-row">
-                    <h3 class="world-luxury-title">Safa Two de GRISOGONO</h3>
+                    <h3 class="world-luxury-title">Expo City Dubai</h3>
                     <span class="world-luxury-loc">
                       <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
-                      Sheikh Zayed Road
+                      Expo Valley
                     </span>
                   </div>
                   <ul class="world-luxury-bullets">
-                    <li>A de GRISOGONO masterpiece</li>
-                    <li>Along the prestigious Sheikh Zayed Road</li>
+                    <li>Home to Ruba in Dubai’s green future-ready district</li>
+                    <li>Minutes from Al Maktoum Airport &amp; Metro connectivity</li>
                   </ul>
                 </div>
                 <button type="button" onclick="openEnquireModal()" class="world-luxury-know-btn">
@@ -1311,20 +1298,43 @@ footer{background-color:#05160F!important;background-image:linear-gradient(180de
               </div>
             </div>
             <div class="world-luxury-slide">
-              <picture class="w-full h-full block"><source media="(max-width: 767px)" srcset="images/location/lm9.webp" data-config-src="locationMob9" /><img src="images/location/l9.webp" data-config-src="location9" alt="Canal Heights" class="world-luxury-img" loading="lazy" /></picture>
+              <picture class="w-full h-full block"><source media="(max-width: 767px)" srcset="images/location/lm8.webp" data-config-src="locationMob8" /><img src="images/location/l8.webp" data-config-src="location8" alt="Meydan Horizon" class="world-luxury-img" loading="lazy" /></picture>
               <div class="world-luxury-scrim"></div>
               <div class="world-luxury-overlay">
                 <div>
                   <div class="world-luxury-title-row">
-                    <h3 class="world-luxury-title">Canal Heights</h3>
+                    <h3 class="world-luxury-title">Meydan Horizon</h3>
                     <span class="world-luxury-loc">
                       <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
-                      Business Bay
+                      MBR City
                     </span>
                   </div>
                   <ul class="world-luxury-bullets">
-                    <li>A de GRISOGONO-branded marvel</li>
-                    <li>A bold leap in architectural brilliance</li>
+                    <li>Home to Chavelle by Imtiaz with crystal lagoon vistas</li>
+                    <li>Central luxury address minutes from Downtown Dubai</li>
+                  </ul>
+                </div>
+                <button type="button" onclick="openEnquireModal()" class="world-luxury-know-btn">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 11V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2"></path><path d="M14 10V4a2 2 0 0 0-2-2 2 2 0 0 0-2 2v2"></path><path d="M10 10.5V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2v8"></path><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"></path></svg>
+                  <span>KNOW MORE</span>
+                </button>
+              </div>
+            </div>
+            <div class="world-luxury-slide">
+              <picture class="w-full h-full block"><source media="(max-width: 767px)" srcset="images/location/lm9.webp" data-config-src="locationMob9" /><img src="images/location/l9.webp" data-config-src="location9" alt="Dubai Islands" class="world-luxury-img" loading="lazy" /></picture>
+              <div class="world-luxury-scrim"></div>
+              <div class="world-luxury-overlay">
+                <div>
+                  <div class="world-luxury-title-row">
+                    <h3 class="world-luxury-title">Dubai Islands</h3>
+                    <span class="world-luxury-loc">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                      Island B Waterfront
+                    </span>
+                  </div>
+                  <ul class="world-luxury-bullets">
+                    <li>Home to Shione by Beyond on exclusive coastal plots</li>
+                    <li>Resort-style waterfront living with marina access</li>
                   </ul>
                 </div>
                 <button type="button" onclick="openEnquireModal()" class="world-luxury-know-btn">
@@ -1413,10 +1423,10 @@ footer{background-color:#05160F!important;background-image:linear-gradient(180de
         <div class="dev-split-left">
           <div class="dev-crypto-area">
             <h2 class="dev-crypto-heading">
-              WHY DAMAC, DANUBE &amp; AZIZI?
+              WHY DUBAI?
             </h2>
             <p class="dev-why-desc">
-              Renowned for iconic developments and exceptional craftsmanship, DAMAC Properties, Danube Properties, and Azizi Developments blend elegance, innovation, and world-class amenities across Dubai&rsquo;s most sought-after destinations.
+              A global destination for luxury living and real estate investment, Dubai offers iconic developments, world-class infrastructure, tax-efficient property ownership and attractive rental potential. Explore a curated selection of premium residences by DAMAC, Danube and Azizi across Dubai&rsquo;s most sought-after locations.
             </p>
             <div class="dev-crypto-cards">
               <!-- Homes delivered -->
@@ -1576,7 +1586,9 @@ footer{background-color:#05160F!important;background-image:linear-gradient(180de
     <footer>
       <div class="lilac-footer-inner">
         <div class="lilac-footer-brand">
-          <img src="" data-config-src="brandLockup" alt="DAMAC | EMAAR | DANUBE PROPERTIES | AZIZI" class="lilac-brand-lockup" style="width:min(480px,92vw);max-width:100%;" />
+          <span style="display:inline-block;background:#FFFFFF;padding:8px 16px;border-radius:8px;box-shadow:0 6px 20px rgba(0,0,0,0.28);max-width:100%;">
+            <img src="images/footer/prop.webp" alt="PropTiger Aurum" class="lilac-brand-lockup" style="width:min(185px,56vw);height:auto;max-width:100%;display:block;" />
+          </span>
         </div>
 
         <p class="lilac-footer-disclaimer">
