@@ -246,35 +246,41 @@ nav.fixed{background:rgba(255,255,255,0.96)!important;backdrop-filter:blur(12px)
 @media (min-width:768px){
   .desktop-img-wrapper{display:block}
   .mobile-img-wrapper{display:none!important}
-  .hero-container{height:clamp(540px,54vw,58.5rem);min-height:540px}
+  .hero-container{height:auto;min-height:clamp(580px,54vw,820px)}
   .hero-slider-wrapper,.slide-layer{position:absolute;inset:0;width:100%;height:100%}
   .desktop-hero-image{object-position:center center}
-  .lilac-desktop-brand{position:absolute;top:6%;right:clamp(20px,3vw,48px);left:auto;transform:none}
-  .lilac-desktop-content{position:absolute;top:9%;left:clamp(28px,4.5vw,64px);max-width:min(540px,46vw)}
-  .lilac-eyebrow{margin-bottom:18px}
-  .lilac-headline{font-size:clamp(22px,2.25vw,33px)}
-  .lilac-tagline-sub{margin-top:16px;margin-bottom:14px}
-  .lilac-subheadline{font-size:clamp(14px,1.35vw,20px);margin-top:10px}
-  .lilac-stats-box{margin-top:26px;display:block}
-  .lilac-stat-cell{padding:12px 14px;text-align:center;display:flex;flex-direction:column;justify-content:center;gap:4px}
+  .lilac-hero-overlay{position:relative;inset:auto;min-height:inherit;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(42px,4.5vw,68px) clamp(24px,4.5vw,64px) 22px}
+  .lilac-desktop-brand{position:absolute;top:clamp(28px,4vw,52px);right:clamp(20px,3vw,48px);left:auto;transform:none}
+  .lilac-desktop-content{position:relative;top:auto;left:auto;max-width:min(560px,48vw)}
+  .lilac-eyebrow{margin-bottom:16px}
+  .lilac-headline{font-size:clamp(22px,2.2vw,33px)}
+  .lilac-tagline-sub{margin-top:14px;margin-bottom:12px}
+  .lilac-subheadline{font-size:clamp(14px,1.3vw,20px);margin-top:10px}
+  .lilac-stats-box{margin-top:22px;display:block}
+  .lilac-stats-header{font-size:clamp(12px,0.98vw,14px);letter-spacing:0.05em;padding:8px 12px}
+  .lilac-stat-cell{padding:10px 12px;text-align:center;display:flex;flex-direction:column;justify-content:center;gap:4px}
   .lilac-stat-cell:nth-child(odd){border-right:1px solid rgba(255,255,255,0.65)}
   .lilac-stat-cell:nth-child(1),.lilac-stat-cell:nth-child(2){border-bottom:1px solid rgba(255,255,255,0.65)}
   .lilac-stat-mobile-only{display:none}
-  .lilac-stat-val{font-size:clamp(15px,1.4vw,21px)}
-  .lilac-stat-lbl{font-size:14.5px}
-  .lilac-cta-row{margin-top:28px;gap:16px;flex-direction:row}
-  .lilac-btn-brochure{padding:8px 20px 8px 10px;font-size:14.5px}
-  .lilac-btn-enquire{padding:11px 28px;font-size:14.5px}
-  .lilac-disclaimer{position:absolute;bottom:20px;left:clamp(28px,4.5vw,64px);max-width:350px;font-size:10.5px}
+  .lilac-stat-val{font-size:clamp(15px,1.35vw,20px)}
+  .lilac-stat-lbl{font-size:clamp(11px,0.88vw,13px)}
+  .lilac-cta-row{margin-top:22px;gap:12px;flex-direction:row;flex-wrap:wrap}
+  .lilac-btn-brochure{padding:8px 18px 8px 10px;font-size:clamp(12px,0.92vw,13.5px);white-space:nowrap}
+  .lilac-btn-enquire{padding:11px 24px;font-size:clamp(12px,0.92vw,13.5px);white-space:nowrap}
+  .lilac-disclaimer{position:relative;bottom:auto;left:auto;margin-top:18px;max-width:480px;font-size:10.5px;text-shadow:0 1px 4px rgba(0,0,0,0.65)}
   .lilac-mobile-brand,.lilac-mobile-stats{display:none}
 }
 @media (max-width:1023px) and (min-width:768px){
-  .hero-container{padding-top:0;min-height:560px}
-  .lilac-desktop-brand{top:6%;right:24px;width:clamp(240px,38vw,360px)!important}
-  .lilac-desktop-content{top:10%;left:24px;max-width:min(460px,54vw)}
+  .hero-container{padding-top:0;min-height:600px}
+  .lilac-hero-overlay{padding:36px 24px 22px}
+  .lilac-desktop-brand{top:32px;right:24px;width:clamp(220px,32vw,340px)!important}
+  .lilac-desktop-content{max-width:min(440px,54vw)}
+  .lilac-headline{font-size:clamp(20px,2.5vw,26px)}
   .lilac-stats-box{max-width:100%}
   .lilac-stat-cell{padding:10px 8px}
-  .lilac-cta-row{flex-wrap:wrap;gap:12px}
+  .lilac-cta-row{flex-wrap:wrap;gap:10px}
+  .lilac-btn-brochure{padding:7px 16px 7px 9px;font-size:12px}
+  .lilac-btn-enquire{padding:10px 20px;font-size:12px}
 }
 .mobile-brand-header{display:none}
 @media (max-width:767px){
